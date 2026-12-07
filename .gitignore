@@ -34,3 +34,9 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+tpch/hudi-warehouse/*
+tpch/iceberg-warehouse/*
+tpch/spark-warehouse/*
+tpch/TPC-H-V3.0.1/dbgen/*
+tpch/delta-tpch/*
