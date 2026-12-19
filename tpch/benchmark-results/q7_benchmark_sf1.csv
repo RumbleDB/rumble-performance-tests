@@ -1,0 +1,5 @@
+label,runs,warmup,mean,std,median
+delta_sf1,0,0,,,
+hive_sf1,0,0,,,
+iceberg_sf1,0,0,,,
+hudi_sf1,0,0,,,
